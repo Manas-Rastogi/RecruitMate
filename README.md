@@ -74,6 +74,7 @@ User Management:* Applicants and Admins can sign up and log in using JWT-based a
 ---------------------------------------------------
 - *Endpoint:* https://api.apilayer.com/resume_parser/upload  
 ---------------------------------------------------
+---------------------------------------------------
 - *Request Type:* POST  
 - *Headers:*  
   - Content-Type: application/octet-stream  
